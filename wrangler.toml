@@ -1,0 +1,7 @@
+name = "d-cdn"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+# Comma-separated list of allowed IPs. Leave blank to allow all.
+ALLOWED_IPS = "@all"

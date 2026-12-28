@@ -1,0 +1,14 @@
+{
+  "name": "d-cdn",
+  "version": "2.0.0",
+  "description": "Self-contained Cloudflare Workers Discord proxy with full sign-in, Gateway WebSocket, and CDN support",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy",
+    "test": "node --test"
+  },
+  "dependencies": {},
+  "license": "ISC"
+}
